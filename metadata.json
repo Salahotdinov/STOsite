@@ -1,6 +1,0 @@
-{
-  "name": "Автосервис АвтоДок",
-  "description": "Профессиональный веб-сайт СТО с каталогом услуг, онлайн-записью, модулем до/после, отзывами с модерацией и административной панелью управления.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

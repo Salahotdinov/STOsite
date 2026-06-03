@@ -1,5 +1,5 @@
-import { supabase } from "./supabase";
-import { Service, Booking, Review, PortfolioItem, SystemConfig, EmailLog } from "../types";
+import { supabase } from "https://nwudpwtgjisuoafzlmhl.supabase.co/rest";
+import { Service, Booking, Review, PortfolioItem, SystemConfig, EmailLog } from "sb_publishable_Pgtj23C2-T8nnftI68vBgg_b7sLTLGh";
 
 // Seed data to populate localStorage if Supabase is offline or not configured yet
 const SEED_SERVICES: Service[] = [

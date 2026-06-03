@@ -288,7 +288,7 @@ async function startServer() {
 
     db.services.push(newService);
     saveDatabase(db);
-    res.status(211).json(newService);
+    res.status(201).json(newService);
   });
 
   app.put("/api/services/:id", (req, res) => {
@@ -373,7 +373,7 @@ async function startServer() {
       logSimulatedEmail(emailSubject, emailBody, "booking");
     }
 
-    res.status(211).json(newBooking);
+    res.status(201).json(newBooking);
   });
 
   app.put("/api/bookings/:id", (req, res) => {
@@ -447,7 +447,7 @@ async function startServer() {
       logSimulatedEmail(emailSubject, emailBody, "review");
     }
 
-    res.status(211).json(newReview);
+    res.status(201).json(newReview);
   });
 
   app.put("/api/reviews/:id", (req, res) => {
@@ -503,7 +503,7 @@ async function startServer() {
 
     db.portfolio.unshift(newItem);
     saveDatabase(db);
-    res.status(211).json(newItem);
+    res.status(201).json(newItem);
   });
 
   app.delete("/api/portfolio/:id", (req, res) => {
